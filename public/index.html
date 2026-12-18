@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mur de Tchat en Direct</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="online-badge">🟢 <span id="status-text">Connecté</span></div>
+
+  <!-- Fond du site où tout le monde écrit -->
+  <div id="background-wall"></div>
+
+  <!-- Barre en bas pour écrire -->
+  <form id="chat-form" class="chat-bar">
+    <input type="text" id="pseudo-input" placeholder="Pseudo" maxlength="15" required>
+    <input type="text" id="message-input" placeholder="Écris quelque chose pour tout le monde..." maxlength="120" required autocomplete="off">
+    <button type="submit">Envoyer</button>
+  </form>
+
+  <!-- Bibliothèque Socket.io fournie automatiquement par ton serveur Render -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
